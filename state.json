@@ -127,7 +127,7 @@
    12.0667
   ]
  },
- "last_run": "2026-12-10T08:11:17+00:00",
+ "last_run": "2026-12-11T01:56:12+00:00",
  "listings": {
   "bike_components:v-40302": {
    "alerted": {
@@ -242,7 +242,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -261,7 +261,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -464,7 +464,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -482,7 +482,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -500,7 +500,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -564,7 +564,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -582,7 +582,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -600,7 +600,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -641,7 +641,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -664,7 +664,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -682,7 +682,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -781,7 +781,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -799,7 +799,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -964,7 +964,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -982,7 +982,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1001,7 +1001,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1025,7 +1025,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": "51702 Bergneustadt Versand",
    "prices": [
@@ -1051,7 +1051,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1075,7 +1075,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1098,7 +1098,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1116,7 +1116,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1134,7 +1134,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1152,7 +1152,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1171,7 +1171,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1195,7 +1195,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1228,37 +1228,6 @@
    "url": "https://bikemarkt.mtb-news.de/article/1798889-trek-emonda-sl5-56-custom",
    "zip": null
   },
-  "bikemarkt:1798955": {
-   "alerted": {
-    "price_drop": [
-     "2026-10-16T09:37:13+00:00",
-     1100.0
-    ]
-   },
-   "first_seen": "2026-09-19T12:47:51+00:00",
-   "is_new": false,
-   "last_seen": "2026-10-26T17:13:10+00:00",
-   "list_price": null,
-   "location": null,
-   "prices": [
-    [
-     "2026-09-19T12:47:51+00:00",
-     1699.0
-    ],
-    [
-     "2026-09-25T19:31:36+00:00",
-     1500.0
-    ],
-    [
-     "2026-10-16T09:37:12+00:00",
-     1100.0
-    ]
-   ],
-   "shipping": false,
-   "title": "Ridley Kanzo Adventure",
-   "url": "https://bikemarkt.mtb-news.de/article/1798955-ridley-kanzo-adventure",
-   "zip": null
-  },
   "bikemarkt:1799076": {
    "alerted": {
     "under_market": [
@@ -1268,7 +1237,7 @@
    },
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1287,7 +1256,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1315,7 +1284,7 @@
    },
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1338,7 +1307,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1357,7 +1326,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1375,7 +1344,7 @@
    "alerted": {},
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1406,7 +1375,7 @@
    },
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1425,7 +1394,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1444,7 +1413,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1468,7 +1437,7 @@
    },
    "first_seen": "2026-09-19T12:47:51+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1486,7 +1455,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T14:23:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1524,7 +1493,7 @@
    "alerted": {},
    "first_seen": "2026-12-04T06:49:43+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1566,41 +1535,6 @@
    "url": "https://bikemarkt.mtb-news.de/article/1800281-benotti-fuoco-carbon",
    "zip": null
   },
-  "bikemarkt:1800365": {
-   "alerted": {},
-   "first_seen": "2026-09-21T16:37:24+00:00",
-   "is_new": false,
-   "last_seen": "2026-10-26T21:50:14+00:00",
-   "list_price": null,
-   "location": null,
-   "prices": [
-    [
-     "2026-09-21T16:37:24+00:00",
-     999.0
-    ],
-    [
-     "2026-10-03T10:19:16+00:00",
-     970.0
-    ],
-    [
-     "2026-10-05T20:48:18+00:00",
-     965.0
-    ],
-    [
-     "2026-10-08T18:40:17+00:00",
-     935.0
-    ],
-    [
-     "2026-10-20T14:51:49+00:00",
-     900.0
-    ]
-   ],
-   "shipping": false,
-   "source": "bikemarkt",
-   "title": "Diamant 140 jahre Edition",
-   "url": "https://bikemarkt.mtb-news.de/article/1800365-diamant-140-jahre-edition",
-   "zip": null
-  },
   "bikemarkt:1800432": {
    "alerted": {
     "price_drop": [
@@ -1614,7 +1548,7 @@
    },
    "first_seen": "2026-09-22T21:38:16+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": "71093 Karte Google",
    "prices": [
@@ -1645,7 +1579,7 @@
    "alerted": {},
    "first_seen": "2026-09-24T18:55:26+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1669,7 +1603,7 @@
    },
    "first_seen": "2026-09-27T10:27:42+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1688,7 +1622,7 @@
    "alerted": {},
    "first_seen": "2026-09-29T17:01:05+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1712,7 +1646,7 @@
    },
    "first_seen": "2026-09-29T21:23:49+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1743,7 +1677,7 @@
    "alerted": {},
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1767,7 +1701,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1794,7 +1728,7 @@
    "alerted": {},
    "first_seen": "2026-10-02T16:38:02+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1813,7 +1747,7 @@
    "alerted": {},
    "first_seen": "2026-10-04T22:29:55+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1865,7 +1799,7 @@
    },
    "first_seen": "2026-10-07T11:39:44+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1900,30 +1834,11 @@
    "url": "https://bikemarkt.mtb-news.de/article/1801188-trek-fx-sl-5-sport",
    "zip": null
   },
-  "bikemarkt:1801303": {
-   "alerted": {},
-   "first_seen": "2026-10-07T11:39:44+00:00",
-   "is_new": false,
-   "last_seen": "2026-10-26T10:53:11+00:00",
-   "list_price": null,
-   "location": "74321 Bietigheim Bissingen",
-   "prices": [
-    [
-     "2026-10-07T11:39:44+00:00",
-     1500.0
-    ]
-   ],
-   "shipping": false,
-   "source": "bikemarkt",
-   "title": "project12 Vegur Gr. XL",
-   "url": "https://bikemarkt.mtb-news.de/article/1801303-project12-vegur-gr-xl",
-   "zip": "74321"
-  },
   "bikemarkt:1801380": {
    "alerted": {},
    "first_seen": "2026-10-08T18:40:17+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1942,7 +1857,7 @@
    "alerted": {},
    "first_seen": "2026-10-10T16:22:45+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -1966,7 +1881,7 @@
    },
    "first_seen": "2026-10-11T11:21:19+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2021,7 +1936,7 @@
    "alerted": {},
    "first_seen": "2026-10-13T12:34:23+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2040,7 +1955,7 @@
    "alerted": {},
    "first_seen": "2026-10-14T15:03:48+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2083,7 +1998,7 @@
    },
    "first_seen": "2026-10-16T09:37:12+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2106,7 +2021,7 @@
    "alerted": {},
    "first_seen": "2026-10-16T22:00:32+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2162,7 +2077,7 @@
    },
    "first_seen": "2026-10-17T16:38:52+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2194,7 +2109,7 @@
    },
    "first_seen": "2026-10-18T16:50:27+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2221,7 +2136,7 @@
    "alerted": {},
    "first_seen": "2026-10-18T13:31:09+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2253,7 +2168,7 @@
    },
    "first_seen": "2026-10-20T19:05:16+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2295,7 +2210,7 @@
    "alerted": {},
    "first_seen": "2026-10-21T19:13:50+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2382,7 +2297,7 @@
    },
    "first_seen": "2026-10-22T09:57:05+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2443,7 +2358,7 @@
    "alerted": {},
    "first_seen": "2026-11-14T17:59:15+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2519,7 +2434,7 @@
    "alerted": {},
    "first_seen": "2026-11-08T11:50:35+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2557,7 +2472,7 @@
    "alerted": {},
    "first_seen": "2026-11-02T22:29:47+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2626,7 +2541,7 @@
    "alerted": {},
    "first_seen": "2026-11-04T12:53:35+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2645,7 +2560,7 @@
    "alerted": {},
    "first_seen": "2026-11-05T20:39:16+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2669,7 +2584,7 @@
    },
    "first_seen": "2026-11-06T19:57:08+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2688,7 +2603,7 @@
    "alerted": {},
    "first_seen": "2026-11-07T11:38:50+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2731,7 +2646,7 @@
    },
    "first_seen": "2026-11-10T13:22:58+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2832,7 +2747,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2851,7 +2766,7 @@
    "alerted": {},
    "first_seen": "2026-11-12T21:25:11+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2870,7 +2785,7 @@
    "alerted": {},
    "first_seen": "2026-11-13T20:27:05+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2932,7 +2847,7 @@
    "alerted": {},
    "first_seen": "2026-11-22T20:30:54+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -2994,7 +2909,7 @@
    "alerted": {},
    "first_seen": "2026-11-24T15:40:55+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -3013,13 +2928,17 @@
    "alerted": {},
    "first_seen": "2026-12-06T14:19:00+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
     [
      "2026-12-06T14:19:00+00:00",
      2000.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1900.0
     ]
    ],
    "shipping": false,
@@ -3037,7 +2956,7 @@
    },
    "first_seen": "2026-12-09T03:30:35+00:00",
    "is_new": false,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": null,
    "location": null,
    "prices": [
@@ -3701,7 +3620,7 @@
    },
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -3744,7 +3663,7 @@
    "alerted": {},
    "first_seen": "2026-11-03T12:44:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2299.0,
    "location": null,
    "prices": [
@@ -3887,7 +3806,7 @@
    "alerted": {},
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2299.0,
    "location": null,
    "prices": [
@@ -3906,7 +3825,7 @@
    "alerted": {},
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2299.0,
    "location": null,
    "prices": [
@@ -3944,7 +3863,7 @@
    "alerted": {},
    "first_seen": "2026-12-08T17:56:36+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2499.0,
    "location": null,
    "prices": [
@@ -3963,7 +3882,7 @@
    "alerted": {},
    "first_seen": "2026-12-08T17:56:36+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2499.0,
    "location": null,
    "prices": [
@@ -4034,7 +3953,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2499.0,
    "location": null,
    "prices": [
@@ -4049,6 +3968,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1799.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1749.0
     ]
    ],
    "shipping": true,
@@ -4061,7 +3984,7 @@
    "alerted": {},
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4084,7 +4007,7 @@
    "alerted": {},
    "first_seen": "2026-09-25T10:06:49+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4115,7 +4038,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4146,7 +4069,7 @@
    "alerted": {},
    "first_seen": "2026-12-09T18:48:50+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4270,16 +4193,25 @@
    "zip": null
   },
   "fahrrad_de:15223183573365-55692661260661": {
-   "alerted": {},
+   "alerted": {
+    "price_drop": [
+     "2026-12-11T01:56:12+00:00",
+     999.0
+    ]
+   },
    "first_seen": "2026-12-06T22:05:01+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
     [
      "2026-12-06T22:05:01+00:00",
      1099.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     999.0
     ]
    ],
    "shipping": true,
@@ -4517,7 +4449,7 @@
    "alerted": {},
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2799.0,
    "location": null,
    "prices": [
@@ -4560,7 +4492,7 @@
    "alerted": {},
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2999.0,
    "location": null,
    "prices": [
@@ -4607,7 +4539,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4639,7 +4571,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4667,7 +4599,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4695,7 +4627,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -4723,7 +4655,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -4755,7 +4687,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -4787,7 +4719,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2099.0,
    "location": null,
    "prices": [
@@ -4842,7 +4774,7 @@
    "alerted": {},
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2699.0,
    "location": null,
    "prices": [
@@ -4861,13 +4793,17 @@
    "alerted": {},
    "first_seen": "2026-12-06T22:05:01+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
     [
      "2026-12-06T22:05:01+00:00",
      1399.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1349.0
     ]
    ],
    "shipping": true,
@@ -4917,7 +4853,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -5114,7 +5050,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -5185,7 +5121,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -5196,6 +5132,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1529.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1499.0
     ]
    ],
    "shipping": true,
@@ -5213,7 +5153,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5245,7 +5185,7 @@
    },
    "first_seen": "2026-09-22T14:31:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5277,7 +5217,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5396,7 +5336,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -5474,7 +5414,7 @@
    },
    "first_seen": "2026-10-01T11:29:48+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -5510,7 +5450,7 @@
    },
    "first_seen": "2026-10-01T11:29:48+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -5546,7 +5486,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5578,7 +5518,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5642,7 +5582,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -5762,35 +5702,20 @@
    "url": "https://www.fahrrad.de/products/r-raymon-territ-ultra-smoke-lavender-black?variant=56601228968309",
    "zip": null
   },
-  "fahrrad_de:15720312897909-56730621280629": {
-   "alerted": {},
-   "first_seen": "2026-09-20T17:38:56+00:00",
-   "is_new": true,
-   "last_seen": "2026-10-26T10:53:11+00:00",
-   "list_price": 2629.0,
-   "location": null,
-   "prices": [
-    [
-     "2026-09-20T17:38:56+00:00",
-     1979.0
-    ]
-   ],
-   "shipping": true,
-   "source": "fahrrad_de",
-   "title": "Superior XR 9.3 GF Gloss Emerald Black / Carbon (2026)",
-   "url": "https://www.fahrrad.de/products/superior-xr-93-gf-gloss-emerald-black-carbon?variant=56730621280629",
-   "zip": null
-  },
   "fahrrad_de:15720314306933-56730627670389": {
    "alerted": {
     "price_drop": [
      "2026-12-02T05:36:38+00:00",
      1549.0
+    ],
+    "under_market": [
+     "2026-12-11T01:56:11+00:00",
+     1499.0
     ]
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 3499.0,
    "location": null,
    "prices": [
@@ -5805,6 +5730,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1549.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1499.0
     ]
    ],
    "shipping": true,
@@ -5822,7 +5751,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2499.0,
    "location": null,
    "prices": [
@@ -6047,7 +5976,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -6075,7 +6004,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -6131,7 +6060,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -6178,7 +6107,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -6206,7 +6135,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -6329,7 +6258,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -6352,7 +6281,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6375,7 +6304,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6398,7 +6327,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6421,7 +6350,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6449,7 +6378,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6481,7 +6410,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6513,7 +6442,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6545,7 +6474,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6572,7 +6501,7 @@
    "alerted": {},
    "first_seen": "2026-11-19T14:15:27+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6595,7 +6524,7 @@
    "alerted": {},
    "first_seen": "2026-09-22T14:31:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6618,7 +6547,7 @@
    "alerted": {},
    "first_seen": "2026-09-21T16:37:24+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6641,7 +6570,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1399.0,
    "location": null,
    "prices": [
@@ -6669,7 +6598,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6697,7 +6626,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6725,7 +6654,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6753,7 +6682,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -6785,7 +6714,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2399.0,
    "location": null,
    "prices": [
@@ -6817,7 +6746,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2399.0,
    "location": null,
    "prices": [
@@ -6849,7 +6778,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2399.0,
    "location": null,
    "prices": [
@@ -6881,7 +6810,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2399.0,
    "location": null,
    "prices": [
@@ -6913,7 +6842,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 2399.0,
    "location": null,
    "prices": [
@@ -6945,7 +6874,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -6977,7 +6906,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7009,7 +6938,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7041,7 +6970,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7064,7 +6993,7 @@
    "alerted": {},
    "first_seen": "2026-10-24T13:33:04+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -7083,7 +7012,7 @@
    "alerted": {},
    "first_seen": "2026-10-24T13:33:04+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -7102,7 +7031,7 @@
    "alerted": {},
    "first_seen": "2026-10-08T18:40:17+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -7159,7 +7088,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7178,7 +7107,7 @@
    "alerted": {},
    "first_seen": "2026-09-21T16:37:24+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7197,7 +7126,7 @@
    "alerted": {},
    "first_seen": "2026-09-25T15:30:23+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7225,7 +7154,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7257,7 +7186,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7289,7 +7218,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7345,7 +7274,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7373,7 +7302,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7401,7 +7330,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7429,7 +7358,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7457,7 +7386,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7485,7 +7414,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7513,7 +7442,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7541,7 +7470,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7588,7 +7517,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7616,7 +7545,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7644,7 +7573,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7672,7 +7601,7 @@
    },
    "first_seen": "2026-09-30T11:02:47+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7700,7 +7629,7 @@
    },
    "first_seen": "2026-09-30T11:02:47+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7728,7 +7657,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7756,7 +7685,7 @@
    },
    "first_seen": "2026-11-06T19:57:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7784,7 +7713,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -7831,7 +7760,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7859,7 +7788,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7887,7 +7816,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7934,7 +7863,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -7962,7 +7891,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8046,7 +7975,7 @@
    },
    "first_seen": "2026-11-06T19:57:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8074,7 +8003,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8102,7 +8031,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8130,7 +8059,7 @@
    },
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8158,7 +8087,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8186,7 +8115,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8214,7 +8143,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8242,7 +8171,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8270,7 +8199,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8298,7 +8227,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8326,7 +8255,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8354,7 +8283,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -8382,7 +8311,7 @@
    },
    "first_seen": "2026-09-30T11:02:47+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8410,7 +8339,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8438,7 +8367,7 @@
    },
    "first_seen": "2026-09-30T11:02:47+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8466,7 +8395,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8494,7 +8423,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8522,7 +8451,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8550,7 +8479,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8578,7 +8507,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8606,7 +8535,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8634,7 +8563,7 @@
    },
    "first_seen": "2026-09-30T11:02:47+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8662,7 +8591,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -8704,7 +8633,7 @@
    "alerted": {},
    "first_seen": "2026-11-23T15:49:48+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8723,7 +8652,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8761,7 +8690,7 @@
    "alerted": {},
    "first_seen": "2026-09-23T09:51:42+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8780,7 +8709,7 @@
    "alerted": {},
    "first_seen": "2026-09-29T17:01:05+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8804,7 +8733,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8832,7 +8761,7 @@
    },
    "first_seen": "2026-09-30T16:50:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8860,7 +8789,7 @@
    },
    "first_seen": "2026-11-06T19:57:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8888,7 +8817,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8916,7 +8845,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8944,7 +8873,7 @@
    },
    "first_seen": "2026-11-06T19:57:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8972,7 +8901,7 @@
    },
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -8995,7 +8924,7 @@
    "alerted": {},
    "first_seen": "2026-10-28T17:19:45+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -9033,7 +8962,7 @@
    "alerted": {},
    "first_seen": "2026-09-23T14:50:24+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -9052,7 +8981,7 @@
    "alerted": {},
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -9071,7 +9000,7 @@
    "alerted": {},
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -9090,7 +9019,7 @@
    "alerted": {},
    "first_seen": "2026-10-28T21:54:35+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9109,7 +9038,7 @@
    "alerted": {},
    "first_seen": "2026-10-22T09:57:05+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9128,7 +9057,7 @@
    "alerted": {},
    "first_seen": "2026-11-06T12:50:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9147,7 +9076,7 @@
    "alerted": {},
    "first_seen": "2026-10-02T10:59:53+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9166,7 +9095,7 @@
    "alerted": {},
    "first_seen": "2026-11-27T23:21:22+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9190,7 +9119,7 @@
    },
    "first_seen": "2026-11-04T12:53:35+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9214,7 +9143,7 @@
    },
    "first_seen": "2026-10-08T11:54:13+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9238,7 +9167,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9262,7 +9191,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9281,7 +9210,7 @@
    "alerted": {},
    "first_seen": "2026-11-24T15:40:55+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9305,7 +9234,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9356,6 +9285,25 @@
    "source": "fahrrad_de",
    "title": "Cube Attain SLX  black´n´chrome (2027)",
    "url": "https://www.fahrrad.de/products/cube-attain-slx-black-n-chrome?variant=57425556996469",
+   "zip": null
+  },
+  "fahrrad_de:15941382177141-57425557029237": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 1299.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     1299.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cube Attain SLX  black´n´chrome (2027)",
+   "url": "https://www.fahrrad.de/products/cube-attain-slx-black-n-chrome?variant=57425557029237",
    "zip": null
   },
   "fahrrad_de:15941382439285-57425558307189": {
@@ -9424,7 +9372,7 @@
    },
    "first_seen": "2026-11-11T12:34:03+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1199.0,
    "location": null,
    "prices": [
@@ -9448,7 +9396,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1199.0,
    "location": null,
    "prices": [
@@ -9472,7 +9420,7 @@
    },
    "first_seen": "2026-10-07T11:39:44+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9496,7 +9444,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9520,7 +9468,7 @@
    },
    "first_seen": "2026-11-26T14:52:22+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -9539,7 +9487,7 @@
    "alerted": {},
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -9558,7 +9506,7 @@
    "alerted": {},
    "first_seen": "2026-10-08T18:40:17+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -9577,7 +9525,7 @@
    "alerted": {},
    "first_seen": "2026-10-08T18:40:17+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -9615,7 +9563,7 @@
    "alerted": {},
    "first_seen": "2026-11-27T14:52:20+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -9634,7 +9582,7 @@
    "alerted": {},
    "first_seen": "2026-10-24T09:23:54+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9653,7 +9601,7 @@
    "alerted": {},
    "first_seen": "2026-10-08T11:54:13+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9677,7 +9625,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9715,7 +9663,7 @@
    "alerted": {},
    "first_seen": "2026-10-16T14:42:25+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9734,7 +9682,7 @@
    "alerted": {},
    "first_seen": "2026-10-02T10:59:53+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9753,7 +9701,7 @@
    "alerted": {},
    "first_seen": "2026-11-26T14:52:22+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -9772,7 +9720,7 @@
    "alerted": {},
    "first_seen": "2026-10-24T13:33:04+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -9791,7 +9739,7 @@
    "alerted": {},
    "first_seen": "2026-11-26T14:52:22+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -9829,7 +9777,7 @@
    "alerted": {},
    "first_seen": "2026-11-27T14:52:20+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9848,7 +9796,7 @@
    "alerted": {},
    "first_seen": "2026-10-08T11:54:13+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9867,7 +9815,7 @@
    "alerted": {},
    "first_seen": "2026-11-24T15:40:55+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -9905,7 +9853,7 @@
    "alerted": {},
    "first_seen": "2026-10-21T14:59:08+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -9924,7 +9872,7 @@
    "alerted": {},
    "first_seen": "2026-10-22T09:57:05+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -9943,7 +9891,7 @@
    "alerted": {},
    "first_seen": "2026-11-03T20:03:00+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -9991,7 +9939,7 @@
    },
    "first_seen": "2026-12-02T05:36:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -10015,7 +9963,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -10039,7 +9987,7 @@
    },
    "first_seen": "2026-09-20T17:38:56+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1299.0,
    "location": null,
    "prices": [
@@ -10110,7 +10058,7 @@
    },
    "first_seen": "2026-10-26T10:53:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1099.0,
    "location": null,
    "prices": [
@@ -10138,7 +10086,7 @@
    },
    "first_seen": "2026-10-26T10:53:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10166,7 +10114,7 @@
    },
    "first_seen": "2026-10-26T10:53:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10194,7 +10142,7 @@
    },
    "first_seen": "2026-10-26T10:53:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10222,7 +10170,7 @@
    },
    "first_seen": "2026-10-26T10:53:11+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10250,7 +10198,7 @@
    },
    "first_seen": "2026-10-23T18:58:37+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10404,6 +10352,82 @@
    "url": "https://www.fahrrad.de/products/b-ware-cube-attain-race-night-n-black-2025?variant=57593588220277",
    "zip": null
   },
+  "fahrrad_de:15997393994101-57625363939701": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Matte Black (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-matte-black?variant=57625363939701",
+   "zip": null
+  },
+  "fahrrad_de:15997393994101-57625363972469": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Matte Black (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-matte-black?variant=57625363972469",
+   "zip": null
+  },
+  "fahrrad_de:15997393994101-57625364005237": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Matte Black (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-matte-black?variant=57625364005237",
+   "zip": null
+  },
+  "fahrrad_de:15997393994101-57625364038005": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Matte Black (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-matte-black?variant=57625364038005",
+   "zip": null
+  },
   "fahrrad_de:15997394190709-57625361547637": {
    "alerted": {
     "price_drop": [
@@ -10516,7 +10540,7 @@
    },
    "first_seen": "2026-10-14T10:02:20+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1899.0,
    "location": null,
    "prices": [
@@ -10527,6 +10551,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1609.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -10544,7 +10572,7 @@
    },
    "first_seen": "2026-10-14T10:02:20+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1899.0,
    "location": null,
    "prices": [
@@ -10555,6 +10583,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1609.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -10572,7 +10604,7 @@
    },
    "first_seen": "2026-10-21T22:39:58+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1999.0,
    "location": null,
    "prices": [
@@ -10619,6 +10651,82 @@
    "url": "https://www.fahrrad.de/products/cannondale-topstone-caad-1-grx-1x-platinum-bronze?variant=57625369280885",
    "zip": null
   },
+  "fahrrad_de:15997395403125-57625371902325": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Chalk (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-chalk?variant=57625371902325",
+   "zip": null
+  },
+  "fahrrad_de:15997395403125-57625371935093": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Chalk (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-chalk?variant=57625371935093",
+   "zip": null
+  },
+  "fahrrad_de:15997395403125-57625371967861": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Chalk (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-chalk?variant=57625371967861",
+   "zip": null
+  },
+  "fahrrad_de:15997395403125-57625372000629": {
+   "alerted": {},
+   "first_seen": "2026-12-11T01:56:10+00:00",
+   "is_new": true,
+   "last_seen": "2026-12-11T01:56:10+00:00",
+   "list_price": 2499.0,
+   "location": null,
+   "prices": [
+    [
+     "2026-12-11T01:56:10+00:00",
+     2049.0
+    ]
+   ],
+   "shipping": true,
+   "source": "fahrrad_de",
+   "title": "Cannondale CAAD14 3 Chalk (2027)",
+   "url": "https://www.fahrrad.de/products/cannondale-caad14-3-chalk?variant=57625372000629",
+   "zip": null
+  },
   "fahrrad_de:15997395960181-57625375342965": {
    "alerted": {
     "price_drop": [
@@ -10628,7 +10736,7 @@
    },
    "first_seen": "2026-10-21T22:39:58+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10656,7 +10764,7 @@
    },
    "first_seen": "2026-11-09T23:22:28+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1699.0,
    "location": null,
    "prices": [
@@ -10684,7 +10792,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10712,7 +10820,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10740,7 +10848,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10768,7 +10876,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10796,7 +10904,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10824,7 +10932,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10852,7 +10960,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -10899,7 +11007,7 @@
    },
    "first_seen": "2026-11-27T14:52:20+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -10910,6 +11018,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -10927,7 +11039,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -10938,6 +11050,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -10955,7 +11071,7 @@
    },
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -10966,6 +11082,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -10983,7 +11103,7 @@
    },
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -10994,6 +11114,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -11011,7 +11135,7 @@
    },
    "first_seen": "2026-11-25T15:25:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11022,6 +11146,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -11039,7 +11167,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11050,6 +11178,10 @@
     [
      "2026-12-02T05:36:37+00:00",
      1619.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1599.0
     ]
    ],
    "shipping": true,
@@ -11067,7 +11199,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -11095,7 +11227,7 @@
    },
    "first_seen": "2026-10-26T17:13:10+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1499.0,
    "location": null,
    "prices": [
@@ -11123,7 +11255,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -11151,7 +11283,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -11179,7 +11311,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1599.0,
    "location": null,
    "prices": [
@@ -11207,7 +11339,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11235,7 +11367,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11263,7 +11395,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11291,7 +11423,7 @@
    },
    "first_seen": "2026-11-12T13:39:31+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11319,7 +11451,7 @@
    },
    "first_seen": "2026-11-19T14:15:27+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11347,7 +11479,7 @@
    },
    "first_seen": "2026-11-19T14:15:27+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1799.0,
    "location": null,
    "prices": [
@@ -11387,6 +11519,10 @@
   },
   "fahrrad_de:16013708853621-57699980902773": {
    "alerted": {
+    "price_drop": [
+     "2026-12-11T01:56:11+00:00",
+     1149.0
+    ],
     "under_market": [
      "2026-11-06T01:29:19+00:00",
      1299.0
@@ -11394,13 +11530,17 @@
    },
    "first_seen": "2026-11-06T01:29:19+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1659.0,
    "location": null,
    "prices": [
     [
      "2026-11-06T01:29:19+00:00",
      1299.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1149.0
     ]
    ],
    "shipping": true,
@@ -11411,6 +11551,10 @@
   },
   "fahrrad_de:16013708853621-57699980935541": {
    "alerted": {
+    "price_drop": [
+     "2026-12-11T01:56:11+00:00",
+     1149.0
+    ],
     "under_market": [
      "2026-11-06T01:29:19+00:00",
      1299.0
@@ -11418,13 +11562,17 @@
    },
    "first_seen": "2026-11-06T01:29:19+00:00",
    "is_new": true,
-   "last_seen": "2026-12-10T08:11:17+00:00",
+   "last_seen": "2026-12-11T01:56:10+00:00",
    "list_price": 1659.0,
    "location": null,
    "prices": [
     [
      "2026-11-06T01:29:19+00:00",
      1299.0
+    ],
+    [
+     "2026-12-11T01:56:10+00:00",
+     1149.0
     ]
    ],
    "shipping": true,
@@ -11572,34 +11720,6 @@
    "source": "rose_sale",
    "title": "Backroad APEX AXS XPLR 1x12",
    "url": "https://www.rosebikes.de/p/rose-backroad-apex-axs-xplr-1x12-2710904?size=7816&product_shape=20856",
-   "zip": null
-  },
-  "rose_sale:2710905": {
-   "alerted": {
-    "under_market": [
-     "2026-09-23T09:51:42+00:00",
-     1299.0
-    ]
-   },
-   "first_seen": "2026-09-23T09:51:42+00:00",
-   "is_new": true,
-   "last_seen": "2026-10-26T21:50:14+00:00",
-   "list_price": 2099.0,
-   "location": null,
-   "prices": [
-    [
-     "2026-09-23T09:51:42+00:00",
-     1299.0
-    ],
-    [
-     "2026-10-26T17:13:10+00:00",
-     1399.0
-    ]
-   ],
-   "shipping": true,
-   "source": "rose_sale",
-   "title": "Backroad AL APEX XPLR 1x12",
-   "url": "https://www.rosebikes.de/p/rose-backroad-al-apex-xplr-1x12-2710905?size=7444&product_shape=20508",
    "zip": null
   },
   "rose_sale:2715089": {
@@ -12288,7 +12408,8 @@
    2000.0,
    2000.0,
    2000.0,
-   2000.0
+   2000.0,
+   1900.0
   ],
   "bmc teammachine": [
    1799.99,
@@ -12569,6 +12690,16 @@
    1899.0,
    1899.0
   ],
+  "cannondale caad14": [
+   2049.0,
+   2049.0,
+   2049.0,
+   2049.0,
+   2049.0,
+   2049.0,
+   2049.0,
+   2049.0
+  ],
   "cannondale slice": [
    1099.0,
    1099.0,
@@ -12813,8 +12944,8 @@
    1399.0,
    1439.0,
    1439.0,
-   1609.0,
-   1609.0,
+   1599.0,
+   1599.0,
    1699.0
   ],
   "canyon aeroad": [
@@ -12988,8 +13119,8 @@
    1300.0,
    1300.0,
    1300.0,
-   1300.0,
-   1300.0,
+   2100.0,
+   2100.0,
    1300.0,
    2100.0,
    2100.0,
@@ -13004,8 +13135,6 @@
    2100.0
   ],
   "canyon grizl": [
-   1600.0,
-   1931.93,
    1091.6,
    1600.0,
    1931.93,
@@ -13062,6 +13191,8 @@
    1600.0,
    1931.93,
    1763.87,
+   1600.0,
+   1931.93,
    1600.0,
    1931.93
   ],
@@ -13083,7 +13214,6 @@
    1900.0,
    1900.0,
    1900.0,
-   1900.0,
    1950.0,
    1900.0,
    1950.0,
@@ -13111,6 +13241,7 @@
    1950.0,
    1950.0,
    1950.0,
+   1343.7,
    1343.7,
    1343.7,
    1343.7,
@@ -13212,8 +13343,8 @@
    2100.0,
    2100.0,
    2100.0,
-   2100.0,
-   2100.0,
+   1931.93,
+   1931.93,
    2100.0,
    1931.93,
    1931.93,
@@ -13332,7 +13463,6 @@
    2499.0
   ],
   "cervélo cerv": [
-   1000.0,
    2000.0,
    1000.0,
    2000.0,
@@ -13340,6 +13470,7 @@
    2000.0,
    1000.0,
    2000.0,
+   1000.0,
    1000.0,
    1000.0,
    1000.0,
@@ -13623,7 +13754,7 @@
    1000.0,
    1000.0,
    1000.0,
-   1000.0,
+   2099.0,
    1000.0,
    2099.0,
    1000.0,
@@ -13676,7 +13807,6 @@
    1699.0,
    1699.0,
    1699.0,
-   1259.0,
    1099.0,
    1099.0,
    1099.0,
@@ -13697,6 +13827,7 @@
    1699.0,
    1699.0,
    1099.0,
+   1299.0,
    1099.0,
    1099.0,
    1099.0,
@@ -13715,7 +13846,7 @@
    1699.0,
    1699.0,
    1699.0,
-   1099.0
+   999.0
   ],
   "cube b": [
    999.0,
@@ -13824,7 +13955,6 @@
    1999.0,
    1999.0,
    1999.0,
-   1999.0,
    1799.0,
    1799.0,
    1799.0,
@@ -13839,7 +13969,8 @@
    1799.0,
    1799.0,
    1799.0,
-   1799.0
+   1799.0,
+   1749.0
   ],
   "cube litening": [
    1990.0,
@@ -14405,7 +14536,7 @@
    1299.0,
    1299.0,
    1299.0,
-   1299.0,
+   1199.0,
    1199.0,
    1199.0,
    1199.0,
@@ -14660,11 +14791,12 @@
    2750.0,
    1200.0,
    1200.0,
+   1200.0,
    1200.0
   ],
   "giant defy": [
    1550.0,
-   1550.0,
+   1480.0,
    1480.0,
    1480.0,
    1480.0,
@@ -15066,7 +15198,7 @@
    1990.0,
    1990.0,
    1990.0,
-   1990.0,
+   1500.0,
    1500.0,
    1500.0,
    1500.0,
@@ -15127,7 +15259,6 @@
    1439.0
   ],
   "kona ouroboros": [
-   1939.0,
    1799.0,
    1939.0,
    1799.0,
@@ -15186,7 +15317,8 @@
    1549.0,
    1549.0,
    1549.0,
-   1549.0
+   1549.0,
+   1499.0
   ],
   "kona rove": [
    939.0,
@@ -16246,8 +16378,6 @@
    2000.0
   ],
   "orbea orca": [
-   1499.0,
-   2049.0,
    1399.0,
    1499.0,
    2049.0,
@@ -16302,17 +16432,19 @@
    1399.0,
    1499.0,
    1749.0,
+   1399.0,
+   1499.0,
    1399.0,
    1499.0,
    1399.0,
    1499.0
   ],
   "orbea terra": [
+   1529.0,
    1619.0,
    1619.0,
-   1529.0,
-   1529.0,
-   1529.0,
+   1619.0,
+   1619.0,
    1799.0,
    1799.0,
    1799.0,
@@ -16597,6 +16729,7 @@
    900.0,
    900.0,
    900.0,
+   900.0,
    900.0
   ],
   "pivot cycles": [
@@ -16633,8 +16766,8 @@
    1700.0,
    1700.0,
    1700.0,
-   1700.0,
    1500.0,
+   1600.0,
    1600.0,
    1600.0,
    1600.0,
@@ -16784,6 +16917,7 @@
    2000.0,
    2000.0,
    2000.0,
+   2000.0,
    2000.0
   ],
   "ragley ragley": [
@@ -16835,7 +16969,7 @@
    2100.0,
    1639.0,
    2100.0,
-   1639.0,
+   1319.0,
    2100.0,
    1319.0,
    2100.0,
@@ -16868,7 +17002,6 @@
    1319.0
   ],
   "raymon soreno": [
-   1799.0,
    1999.0,
    1799.0,
    1999.0,
@@ -16927,7 +17060,8 @@
    1529.0,
    1529.0,
    1529.0,
-   1529.0
+   1529.0,
+   1499.0
   ],
   "raymon territ": [
    1229.0,
@@ -17141,13 +17275,13 @@
    1550.0,
    1500.0,
    1550.0,
+   1550.0,
+   1550.0,
+   1550.0,
+   1550.0,
+   1550.0,
+   1550.0,
    1500.0,
-   1550.0,
-   1550.0,
-   1550.0,
-   1550.0,
-   1550.0,
-   1550.0,
    1550.0,
    1500.0,
    1550.0,
@@ -17783,7 +17917,6 @@
    1600.0
   ],
   "rose bikes rose": [
-   1599.0,
    1700.0,
    1599.0,
    1700.0,
@@ -17791,6 +17924,7 @@
    1700.0,
    1599.0,
    1700.0,
+   1599.0,
    1599.0,
    1599.0,
    1599.0,
@@ -18099,6 +18233,7 @@
    1900.0,
    1900.0,
    1900.0,
+   1900.0,
    1900.0
   ],
   "santa cruz bicycles": [
@@ -18252,8 +18387,6 @@
    2059.0,
    2069.0,
    2059.0,
-   2069.0,
-   2059.0,
    1769.0,
    1949.0,
    2059.0,
@@ -18279,6 +18412,8 @@
    1949.0,
    2059.0,
    1769.0,
+   1949.0,
+   2059.0,
    1949.0,
    2059.0,
    1949.0,
@@ -18356,7 +18491,6 @@
    920.0
   ],
   "scott scale": [
-   950.0,
    1500.0,
    950.0,
    1500.0,
@@ -18415,6 +18549,7 @@
    950.0,
    1500.0,
    950.0,
+   1500.0,
    1500.0
   ],
   "scott speedster": [
@@ -18429,17 +18564,17 @@
    1349.0,
    1349.0,
    1399.0,
+   1619.0,
+   1619.0,
+   1619.0,
+   1619.0,
+   1619.0,
+   1619.0,
    1349.0,
    1349.0,
    1349.0,
    1349.0,
    1349.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
    1439.0,
    1439.0,
    1439.0,
@@ -18447,12 +18582,12 @@
    1349.0,
    1349.0,
    950.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
-   1619.0,
+   1599.0,
+   1599.0,
+   1599.0,
+   1599.0,
+   1599.0,
+   1599.0,
    1619.0,
    1619.0,
    1619.0,
@@ -18460,7 +18595,7 @@
    1119.0,
    1349.0,
    1349.0,
-   1399.0,
+   1349.0,
    1619.0,
    1619.0,
    1619.0,
@@ -18560,7 +18695,6 @@
    2000.0,
    2000.0,
    2000.0,
-   2000.0,
    1750.0,
    1750.0,
    1750.0,
@@ -18582,6 +18716,7 @@
    1599.0,
    1599.0,
    1599.0,
+   1455.0,
    1455.0,
    1455.0,
    1455.0,
@@ -19211,8 +19346,8 @@
    1299.0,
    1299.0,
    1299.0,
-   1299.0,
-   1299.0
+   1149.0,
+   1149.0
   ],
   "trek checkpoint": [
    1160.0,
@@ -19278,7 +19413,6 @@
   ],
   "trek emonda": [
    1500.0,
-   1500.0,
    1111.0,
    1500.0,
    1500.0,
@@ -19335,6 +19469,7 @@
    1500.0,
    1111.0,
    1500.0,
+   1111.0,
    1111.0,
    1111.0
   ],
@@ -19360,7 +19495,6 @@
    1750.0,
    1750.0,
    1750.0,
-   1750.0,
    1700.0,
    1700.0,
    1700.0,
@@ -19373,6 +19507,7 @@
    1700.0,
    1700.0,
    1700.0,
+   1500.0,
    1500.0,
    1500.0,
    1500.0,
@@ -19748,6 +19883,7 @@
    1899.0,
    1899.0,
    1899.0,
+   1899.0,
    1899.0
   ],
   "wilier cento10": [
@@ -20064,6 +20200,16 @@
    1168.07,
    1168.07
   ],
+  "cannondale caad14": [
+   2499.0,
+   2499.0,
+   2499.0,
+   2499.0,
+   2499.0,
+   2499.0,
+   2499.0,
+   2499.0
+  ],
   "cannondale topstone": [
    1699.0,
    1899.0,
@@ -20264,10 +20410,11 @@
    2499.0,
    2499.0,
    2499.0,
+   2499.0,
+   2499.0,
    2499.0
   ],
   "canyon grizl": [
-   2299.0,
    2499.0,
    1299.0,
    2299.0,
@@ -20326,9 +20473,11 @@
    2099.0,
    2299.0,
    2099.0,
+   2299.0,
    2299.0
   ],
   "canyon inflite": [
+   1599.0,
    1599.0,
    1599.0,
    1599.0,
@@ -20352,6 +20501,8 @@
    2499.0,
    2499.0,
    2499.0,
+   2299.0,
+   2299.0,
    2299.0,
    2299.0,
    2299.0,
@@ -20528,6 +20679,7 @@
    2799.0,
    2799.0,
    2799.0,
+   2799.0,
    2799.0
   ],
   "cube attain": [
@@ -20551,7 +20703,6 @@
    1699.0,
    1699.0,
    1699.0,
-   1399.0,
    1099.0,
    1099.0,
    1099.0,
@@ -20572,6 +20723,7 @@
    1699.0,
    1699.0,
    1099.0,
+   1299.0,
    1099.0,
    1099.0,
    1099.0,
@@ -21155,13 +21307,13 @@
    2599.0
   ],
   "orbea terra": [
-   1799.0,
-   1799.0,
-   1799.0,
-   1799.0,
    1699.0,
    1699.0,
    1699.0,
+   1799.0,
+   1799.0,
+   1799.0,
+   1799.0,
    1999.0,
    1999.0,
    1999.0,
@@ -21585,7 +21737,6 @@
    3016.81
   ],
   "scott addict": [
-   2599.0,
    2699.0,
    2599.0,
    2699.0,
@@ -21594,6 +21745,7 @@
    2599.0,
    2699.0,
    2599.0,
+   2699.0,
    2699.0,
    2699.0,
    2699.0,
@@ -21659,17 +21811,17 @@
    1499.0,
    1499.0,
    1499.0,
+   1799.0,
+   1799.0,
+   1799.0,
+   1799.0,
+   1799.0,
+   1799.0,
    1499.0,
    1499.0,
    1499.0,
    1499.0,
    1499.0,
-   1799.0,
-   1799.0,
-   1799.0,
-   1799.0,
-   1799.0,
-   1799.0,
    1599.0,
    1599.0,
    1599.0,
